@@ -143,3 +143,16 @@
 &emsp;&emsp;（3）实现课程签到功能，点击待签到中的响应签到，可进行人脸识别签到，若识别成功。则进行地点获取，地点获取成功，签到成功。\
 &emsp;&emsp;（4） 实现查看已签到功能，可看到自己完成签到的课程。\
 &emsp;&emsp;（5） 实现可修改个人信息功能。
+
+# 附录1：最小需求子集图
+## 登陆注册
+![登陆注册](https://pics.images.ac.cn/image/5ec3e1a539f19.html)
+
+## 学生端
+![学生端](https://pics.images.ac.cn/image/5ec3e1adba585.html)
+
+## 教师端
+![教师端](https://pics.images.ac.cn/image/5ec3e1a8a010a.html)
+
+## web端
+![web端](https://pics.images.ac.cn/image/5ec3e1a3744af.html)
